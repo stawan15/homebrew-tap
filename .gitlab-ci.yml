@@ -16,5 +16,5 @@ update_formula:
         echo "No formula changes"
         exit 0
       fi
-    - git commit -m "chore: update ${FORMULA} to ${VERSION}"
+    - git commit -m "update formula ${FORMULA} ${VERSION}"
     - git push "https://oauth2:${TAP_WRITE_TOKEN}@gitlab.com/sutipojr/homebrew-tap.git" HEAD:main
