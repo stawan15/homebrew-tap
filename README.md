@@ -1,12 +1,13 @@
-# stawan15/homebrew-tap
+# sutipojr/homebrew-tap
 
-Homebrew tap for installing **kamal-tui**.
+Homebrew tap for installing **kamal-tui**, **download-inbox-cleaner** and **litty**.
 
 ## Install
 
 ```bash
-brew tap stawan15/tap
+brew tap sutipojr/tap https://gitlab.com/sutipojr/homebrew-tap.git
 brew install kamal-tui
+brew install download-inbox-cleaner
 ```
 
 ## Upgrade
@@ -22,19 +23,22 @@ brew upgrade kamal-tui
 brew uninstall kamal-tui
 ```
 
-## Formula
+## Formulae
 
 - `Formula/kamal-tui.rb`
+- `Formula/download-inbox-cleaner.rb`
+- `Formula/litty.rb`
+- `Casks/litty.rb`
+
+## litty
+
+A tiny, fast terminal emulator: https://gitlab.com/sutipojr/litty
+
+```bash
+brew install --cask sutipojr/tap/litty   # macOS app
+brew install sutipojr/tap/litty          # Linux
+```
 
 ## License
 
 Formula metadata references the MIT license for `kamal-tui`.
-
-## litty
-
-A tiny, fast terminal emulator: https://github.com/stawan15/litty
-
-```bash
-brew install --cask stawan15/tap/litty   # macOS app
-brew install stawan15/tap/litty          # Linux
-```
