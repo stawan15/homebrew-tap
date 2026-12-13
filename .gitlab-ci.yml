@@ -1,0 +1,20 @@
+stages:
+  - update
+
+update_formula:
+  stage: update
+  image: ruby:3.4
+  rules:
+    - if: '$FORMULA && $VERSION && $PROJECT_ID && $PACKAGE && $ASSETS'
+  script:
+    - ruby scripts/update_formula.rb
+    - git config user.name "homebrew-release-bot"
+    - git config user.email "homebrew-release-bot@users.noreply.gitlab.com"
+    - git add Formula
+    - |
+      if git diff --cached --quiet; then
+        echo "No formula changes"
+        exit 0
+      fi
+    - git commit -m "chore: update ${FORMULA} to ${VERSION}"
+    - git push "https://oauth2:${TAP_WRITE_TOKEN}@gitlab.com/sutipojr/homebrew-tap.git" HEAD:main
