@@ -1,18 +1,18 @@
 class Litty < Formula
   desc "Tiny, fast, zero-config terminal emulator"
-  homepage "https://github.com/stawan15/litty"
-  version "0.8.8"
+  homepage "https://gitlab.com/sutipojr/litty"
+  version "0.8.9"
   license "MIT"
 
   # macOS users: `brew install --cask stawan15/tap/litty` (the app bundle).
   depends_on :linux
 
   if Hardware::CPU.arm?
-    url "https://github.com/stawan15/litty/releases/download/v#{version}/litty-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "6223004ad484d24e4fc36c924fb1895fb0fc39a9da34dd575d8bfb6f8f8df886"
+    url "https://gitlab.com/api/v4/projects/sutipojr%2Flitty/packages/generic/litty/#{version}/litty-#{version}-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "3311c0ea30310f8ab6bba05aafaf1c26c6aebec994d2c1001b81b938942b0543"
   else
-    url "https://github.com/stawan15/litty/releases/download/v#{version}/litty-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d44a7c444e89e0647a0fbbbc7c73bc3d2455533558e6b30f5e7ec2f8aded7593"
+    url "https://gitlab.com/api/v4/projects/sutipojr%2Flitty/packages/generic/litty/#{version}/litty-#{version}-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "d58f578ce089844c1df443cf0228f76fc4c9145a281ecfd5a0b2aad6c0e896af"
   end
 
   def install
