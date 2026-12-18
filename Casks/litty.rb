@@ -1,6 +1,6 @@
 cask "litty" do
-  version "0.8.13"
-  sha256 "b972b86510976bace3e251e0d5b50805923da234feb90d05aed63d05a3680512"
+  version "0.8.14"
+  sha256 "303d6cfa39493fe84f2959996d75021eba1898a0042b97350ae439e939dce8c3"
 
   url "https://gitlab.com/api/v4/projects/sutipojr%2Flitty/packages/generic/litty/#{version}/litty-#{version}-macos-universal.dmg"
   name "litty"
